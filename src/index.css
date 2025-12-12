@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+.btn-primary {
+  @apply bg-beauty-pink text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg;
+}
+
+.btn-secondary {
+  @apply bg-beauty-dark text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg;
+}
